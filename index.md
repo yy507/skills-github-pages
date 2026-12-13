@@ -1,3 +1,3 @@
----
-title: Welcome to my blog!
----
+# 歡迎
+
+這是我搭建的第一個靜態網站！
